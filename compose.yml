@@ -1,0 +1,11 @@
+services:
+  hostning:
+    container_name:  nginx1
+    image:  c6a829067c38
+    ports:
+    - "32768:80"
+    volumes:
+    - nginx_data:/data
+volumes:
+  nginx_data:
+
